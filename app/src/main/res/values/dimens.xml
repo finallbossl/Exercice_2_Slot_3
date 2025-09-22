@@ -1,0 +1,5 @@
+<resources>
+    <dimen name="note_margin_vertical">8dp</dimen>
+    <dimen name="note_padding_horizontal">20dp</dimen>
+    <dimen name="note_padding_vertical">16dp</dimen>
+</resources>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Chủ đạo: Xanh lá / Phụ: Vàng -->
+    <color name="md_green_primary">#2E7D32</color>
+    <color name="md_green_on">#FFFFFF</color>
+    <color name="md_yellow_secondary">#FBC02D</color>
+    <color name="md_yellow_on">#212121</color>
+
+    <!-- Ghi chú -->
+    <color name="noteBgLight">#F1F8E9</color> <!-- xanh nhạt -->
+    <color name="noteText">#222222</color>
+</resources>
+

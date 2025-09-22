@@ -1,0 +1,5 @@
+<resources>
+    <style name="NoteTextStyle" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/noteText</item>
+    </style>
+</resources>

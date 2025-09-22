@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">NoteBoard</string>
+    <string name="app_title">Bảng ghi chú của tôi</string>
+    <string name="btn_add">+ Thêm</string>
+    <string name="hint_note">Nhập ghi chú...</string>
+    <string name="trash_bin">Thùng rác</string>
+</resources>
